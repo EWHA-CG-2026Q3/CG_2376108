@@ -71,6 +71,10 @@ Shader "CG/S20_MyToon"
                 return float4(color, 1);
             }
             ENDHLSL
+
         }
+
+        // 그림자 드리우기: Lit 셰이더의 Pass를 빌려 옴
+        UsePass "Universal Render Pipeline/Lit/SHADOWCASTER"
     }
 }
